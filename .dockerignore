@@ -1,0 +1,14 @@
+.git
+.github
+.next
+node_modules
+npm-debug.log*
+Dockerfile*
+docker-compose*
+.env
+.env.local
+.env.*.local
+README.md
+Assignment - Resume Builder_Attendance Management.pdf
+growth-resu.pdf
+

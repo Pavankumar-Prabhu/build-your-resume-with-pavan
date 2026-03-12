@@ -1,0 +1,17 @@
+services:
+  app:
+    image: ${APP_IMAGE:-ghcr.io/your-github-username/your-repository:latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: resume-canvas-builder
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOSTNAME: 0.0.0.0
+      MONGODB_URI: ${MONGODB_URI}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
